@@ -1,0 +1,17 @@
+{
+  "name": "Eaglercraft",
+  "short_name": "Minecraft",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#222222",
+  "theme_color": "#4caf50",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
